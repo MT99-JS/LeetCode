@@ -4,14 +4,15 @@ class Solution {
         int minPrice = Integer.MAX_VALUE;
         int maxProfit = 0;
 
-        for(int price:prices){
-            if(price<minPrice){
-                minPrice = price;
-            }
-            else{
-               int profit = price - minPrice;
-               maxProfit = Math.max(profit,maxProfit);
-            }
+        for(int i=0;i<prices.length;i++){
+
+            //Find the min buying proice
+
+            minPrice = Math.min(minPrice,prices[i]);
+
+            int profit = prices[i] - minPrice;
+
+            maxProfit = Math.max(maxProfit,profit);
         }
 
         return maxProfit;
