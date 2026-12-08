@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MT99-JS/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MT99-JS/LeetCode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/MT99-JS/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0338-counting-bits](https://github.com/MT99-JS/LeetCode/tree/main/0338-counting-bits/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -147,5 +148,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/MT99-JS/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
+| [0338-counting-bits](https://github.com/MT99-JS/LeetCode/tree/main/0338-counting-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/MT99-JS/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 <!---LeetCode Topics End-->
